@@ -19,5 +19,5 @@ if user_name == ('Virat_kohli_18'):
         print('retry')
 
 else:
-    print('usename doesnot exists')
+    print('username doesnot exists')
     print('try again')
